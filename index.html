@@ -1,0 +1,2062 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Barbacoa La Cabaña | El Paso, TX</title>
+
+<meta name="description"
+content="Barbacoa La Cabaña - Authentic Mexican barbacoa, tacos, burritos and breakfast in El Paso, Texas.">
+
+<style>
+
+/* =========================
+   RESET
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #fff8ed;
+  color: #32150c;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+/* =========================
+   COLORS
+========================= */
+
+:root {
+  --red: #8c1d18;
+  --dark-red: #5d120e;
+  --cream: #fff8ed;
+  --gold: #e7a52b;
+  --dark: #28120b;
+  --green: #3c6b35;
+  --white: #ffffff;
+  --gray: #6d5a50;
+}
+
+/* =========================
+   TOP BAR
+========================= */
+
+.top-bar {
+  background: var(--dark);
+  color: white;
+  text-align: center;
+  padding: 9px;
+  font-size: 14px;
+}
+
+.top-bar span {
+  color: #ffd36b;
+  font-weight: bold;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+header {
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  box-shadow: 0 3px 15px rgba(0,0,0,.12);
+}
+
+.navbar {
+  max-width: 1200px;
+  min-height: 85px;
+  margin: auto;
+  padding: 10px 25px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--red);
+}
+
+.logo-symbol {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--red);
+  border: 4px solid var(--gold);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 31px;
+  box-shadow: 0 3px 8px rgba(0,0,0,.2);
+}
+
+.logo-text {
+  font-family: Georgia, serif;
+  line-height: 1.05;
+}
+
+.logo-text strong {
+  display: block;
+  font-size: 22px;
+}
+
+.logo-text small {
+  color: var(--green);
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+/* =========================
+   NAV LINKS
+========================= */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: var(--dark);
+  font-weight: bold;
+  transition: .2s;
+}
+
+.nav-links a:hover {
+  color: var(--red);
+}
+
+.nav-button {
+  background: var(--red);
+  color: white !important;
+  padding: 11px 18px;
+  border-radius: 7px;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+  min-height: 720px;
+
+  background:
+    linear-gradient(
+      rgba(35,12,5,.68),
+      rgba(35,12,5,.68)
+    ),
+    url("https://images.unsplash.com/photo-1552332386-f8dd00dc2f85?auto=format&fit=crop&w=1800&q=85")
+    center/cover;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+  color: white;
+  padding: 50px 20px;
+}
+
+.hero-content {
+  max-width: 900px;
+}
+
+.hero-logo {
+  width: 125px;
+  height: 125px;
+  margin: 0 auto 25px;
+
+  background: var(--red);
+  border: 6px solid var(--gold);
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 65px;
+  box-shadow: 0 8px 25px rgba(0,0,0,.4);
+}
+
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(48px,8vw,90px);
+  line-height: 1;
+  margin-bottom: 20px;
+  text-shadow: 3px 3px 5px rgba(0,0,0,.5);
+}
+
+.hero h1 span {
+  color: #ffd15c;
+}
+
+.hero p {
+  font-size: 22px;
+  margin-bottom: 30px;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.button {
+  display: inline-block;
+  padding: 14px 25px;
+  border-radius: 7px;
+  font-weight: bold;
+  transition: .2s;
+}
+
+.button:hover {
+  transform: translateY(-3px);
+}
+
+.button-gold {
+  background: var(--gold);
+  color: #32150c;
+}
+
+.button-red {
+  background: var(--red);
+  color: white;
+}
+
+.button-white {
+  background: white;
+  color: var(--red);
+}
+
+/* =========================
+   GENERAL SECTIONS
+========================= */
+
+section {
+  padding: 85px 20px;
+}
+
+.section-container {
+  max-width: 1150px;
+  margin: auto;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-title .small {
+  color: var(--green);
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 13px;
+}
+
+.section-title h2 {
+  color: var(--red);
+  font-family: Georgia, serif;
+  font-size: 46px;
+  margin: 8px 0;
+}
+
+.section-title p {
+  color: #765b50;
+  max-width: 650px;
+  margin: auto;
+}
+
+/* =========================
+   ABOUT
+========================= */
+
+.about {
+  background: white;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+  align-items: center;
+}
+
+.about-image {
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 12px 35px rgba(0,0,0,.15);
+}
+
+.about-image img {
+  height: 480px;
+  object-fit: cover;
+}
+
+.about-content h3 {
+  font-family: Georgia, serif;
+  color: var(--red);
+  font-size: 34px;
+  margin-bottom: 18px;
+}
+
+.about-content p {
+  margin-bottom: 18px;
+  color: #624d43;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.feature {
+  padding: 15px;
+  background: var(--cream);
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.feature span {
+  color: var(--green);
+}
+
+/* =========================
+   DETAILS
+========================= */
+
+.details-section {
+  background: var(--cream);
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+}
+
+.detail-card {
+  background: white;
+  padding: 30px 20px;
+  text-align: center;
+  border-radius: 14px;
+  box-shadow: 0 5px 18px rgba(0,0,0,.07);
+  transition: .2s;
+}
+
+.detail-card:hover {
+  transform: translateY(-5px);
+}
+
+.detail-icon {
+  font-size: 40px;
+  margin-bottom: 12px;
+}
+
+.detail-card h3 {
+  color: var(--red);
+  font-family: Georgia, serif;
+  margin-bottom: 8px;
+}
+
+.detail-card p {
+  color: var(--gray);
+  font-size: 14px;
+}
+
+/* =========================
+   MENU
+========================= */
+
+.menu-section {
+  background: #fff8ed;
+}
+
+.categories {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 35px;
+}
+
+.category {
+  background: white;
+  border: 2px solid #eadccf;
+  color: var(--red);
+  padding: 10px 18px;
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+.category.active {
+  background: var(--red);
+  color: white;
+  border-color: var(--red);
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 25px;
+}
+
+.menu-card {
+  background: white;
+  border-radius: 13px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0,0,0,.09);
+  transition: .25s;
+}
+
+.menu-card:hover {
+  transform: translateY(-7px);
+}
+
+.menu-photo {
+  height: 190px;
+  overflow: hidden;
+}
+
+.menu-photo img {
+  height: 100%;
+  object-fit: cover;
+  transition: .3s;
+}
+
+.menu-card:hover .menu-photo img {
+  transform: scale(1.06);
+}
+
+.menu-info {
+  padding: 22px;
+}
+
+.menu-name {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+
+  color: var(--red);
+  font-family: Georgia, serif;
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.menu-price {
+  color: var(--gold);
+  white-space: nowrap;
+}
+
+.menu-description {
+  color: var(--gray);
+  font-size: 14px;
+}
+
+/* =========================
+   SPECIAL
+========================= */
+
+.special {
+  background:
+    linear-gradient(
+      rgba(140,29,24,.92),
+      rgba(93,18,14,.92)
+    ),
+    url("https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1600&q=80")
+    center/cover;
+
+  color: white;
+  text-align: center;
+}
+
+.special h2 {
+  font-family: Georgia, serif;
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+
+.special p {
+  font-size: 20px;
+  margin-bottom: 25px;
+}
+
+/* =========================
+   GALLERY
+========================= */
+
+.gallery {
+  background: white;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 12px;
+}
+
+.gallery-item {
+  height: 260px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.gallery-item img {
+  height: 100%;
+  object-fit: cover;
+  transition: .3s;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.08);
+}
+
+/* =========================
+   REVIEWS
+========================= */
+
+.reviews {
+  background: #f4eadc;
+}
+
+.review-summary {
+  background: white;
+  border-radius: 18px;
+  padding: 35px;
+  margin-bottom: 35px;
+
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 35px;
+  align-items: center;
+
+  box-shadow: 0 8px 25px rgba(0,0,0,.08);
+}
+
+.big-rating {
+  text-align: center;
+  border-right: 1px solid #ddd;
+}
+
+.big-rating-number {
+  font-size: 60px;
+  font-weight: bold;
+  color: var(--red);
+  line-height: 1;
+}
+
+.big-rating-stars {
+  color: var(--gold);
+  font-size: 25px;
+  margin: 8px 0;
+}
+
+.rating-bars {
+  max-width: 600px;
+}
+
+.rating-row {
+  display: grid;
+  grid-template-columns: 45px 1fr 40px;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 0;
+}
+
+.rating-bar {
+  height: 9px;
+  background: #e5ddd5;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.rating-fill {
+  height: 100%;
+  background: var(--gold);
+  border-radius: 20px;
+}
+
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 25px;
+}
+
+.review {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 7px 22px rgba(0,0,0,.08);
+}
+
+.review-photo {
+  height: 220px;
+  overflow: hidden;
+}
+
+.review-photo img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.review-content {
+  padding: 25px;
+}
+
+.reviewer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.reviewer-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.reviewer-name {
+  font-weight: bold;
+  color: var(--red);
+}
+
+.verified {
+  color: var(--green);
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.review-text {
+  color: #5c4a42;
+  margin: 15px 0;
+}
+
+.review-footer {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #eee;
+  padding-top: 15px;
+  color: #777;
+  font-size: 13px;
+}
+
+.stars {
+  color: var(--gold);
+  font-size: 23px;
+  letter-spacing: 2px;
+}
+
+.review-cta {
+  margin-top: 35px;
+  background: var(--red);
+  color: white;
+  border-radius: 15px;
+  padding: 35px;
+  text-align: center;
+}
+
+.review-cta h3 {
+  font-family: Georgia, serif;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.review-cta p {
+  margin-bottom: 20px;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact {
+  background: white;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.contact-card {
+  background: var(--cream);
+  padding: 35px;
+  border-radius: 12px;
+  border-top: 5px solid var(--red);
+}
+
+.contact-card h3 {
+  color: var(--red);
+  font-family: Georgia, serif;
+  font-size: 27px;
+  margin-bottom: 15px;
+}
+
+.contact-card p {
+  color: var(--gray);
+  margin: 7px 0;
+}
+
+.contact-icon {
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+.map {
+  width: 100%;
+  height: 350px;
+  border: 0;
+  border-radius: 12px;
+  margin-top: 25px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+  background: var(--dark);
+  color: white;
+  padding: 55px 20px 25px;
+}
+
+.footer-grid {
+  max-width: 1100px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 40px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.footer-logo-symbol {
+  width: 55px;
+  height: 55px;
+  background: var(--red);
+  border: 3px solid var(--gold);
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 28px;
+}
+
+footer h3 {
+  color: #ffd15c;
+  margin-bottom: 15px;
+}
+
+footer a {
+  color: white;
+}
+
+footer a:hover {
+  color: #ffd15c;
+}
+
+.copyright {
+  border-top: 1px solid rgba(255,255,255,.15);
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 20px;
+  color: #c9bbb3;
+  font-size: 14px;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 900px) {
+
+  .nav-links {
+    gap: 12px;
+  }
+
+  .details-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .menu-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .review-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .review-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .big-rating {
+    border-right: none;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 25px;
+  }
+}
+
+@media (max-width: 700px) {
+
+  .navbar {
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .menu-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .gallery-item {
+    height: 180px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .footer-logo {
+    justify-content: center;
+  }
+
+  .hero {
+    min-height: 650px;
+  }
+
+  .hero h1 {
+    font-size: 50px;
+  }
+
+  .section-title h2 {
+    font-size: 37px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =========================
+     TOP BAR
+========================= -->
+
+<div class="top-bar">
+  🌮 <span>Authentic Mexican Barbacoa</span>
+  • El Paso, Texas
+</div>
+
+
+<!-- =========================
+     NAVIGATION
+========================= -->
+
+<header>
+
+<div class="navbar">
+
+<a href="#" class="logo">
+
+  <div class="logo-symbol">🌮</div>
+
+  <div class="logo-text">
+    <strong>Barbacoa</strong>
+    <strong>La Cabaña</strong>
+    <small>EL PASO • TEXAS</small>
+  </div>
+
+</a>
+
+<ul class="nav-links">
+
+  <li><a href="#about">About</a></li>
+  <li><a href="#menu">Menu</a></li>
+  <li><a href="#gallery">Gallery</a></li>
+  <li><a href="#reviews">Reviews</a></li>
+  <li><a href="#contact">Contact</a></li>
+
+  <li>
+    <a class="nav-button" href="tel:+19153072032">
+      Call Now
+    </a>
+  </li>
+
+</ul>
+
+</div>
+
+</header>
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+  <div class="hero-logo">
+    🌮
+  </div>
+
+  <h1>
+    Barbacoa<br>
+    <span>La Cabaña</span>
+  </h1>
+
+  <p>
+    Authentic Mexican flavor made fresh for El Paso.
+  </p>
+
+  <div class="hero-buttons">
+
+    <a class="button button-gold" href="#menu">
+      View Our Menu
+    </a>
+
+    <a class="button button-white"
+       href="tel:+19153072032">
+      📞 Call Now
+    </a>
+
+    <a class="button button-red"
+       href="https://www.google.com/maps/search/?api=1&query=835+N+Zaragoza+Rd+El+Paso+TX+79907"
+       target="_blank">
+      📍 Directions
+    </a>
+
+  </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     ABOUT
+========================= -->
+
+<section class="about" id="about">
+
+<div class="section-container">
+
+<div class="section-title">
+
+  <div class="small">Welcome</div>
+
+  <h2>Made With Tradition</h2>
+
+  <p>
+    Big Mexican flavor, traditional recipes and food
+    made for the whole family.
+  </p>
+
+</div>
+
+
+<div class="about-grid">
+
+<div class="about-image">
+
+<img
+src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=1000&q=85"
+alt="Mexican food">
+
+</div>
+
+
+<div class="about-content">
+
+<h3>Welcome to La Cabaña</h3>
+
+<p>
+At Barbacoa La Cabaña, we bring traditional Mexican
+flavors to El Paso. From tender barbacoa to tacos,
+burritos, gorditas and breakfast favorites, our goal
+is simple: serve delicious food that feels like home.
+</p>
+
+<p>
+Stop by for breakfast, grab lunch with the family,
+or pick up your favorite Mexican dishes to take home.
+</p>
+
+<div class="features">
+
+<div class="feature">
+<span>✓</span> Fresh Food
+</div>
+
+<div class="feature">
+<span>✓</span> Authentic Flavor
+</div>
+
+<div class="feature">
+<span>✓</span> Family Friendly
+</div>
+
+<div class="feature">
+<span>✓</span> Drive-Through
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     DETAILS
+========================= -->
+
+<section class="details-section">
+
+<div class="section-container">
+
+<div class="section-title">
+
+<div class="small">Why Visit Us</div>
+
+<h2>La Cabaña Experience</h2>
+
+<p>
+Good food, friendly service and authentic Mexican flavor.
+</p>
+
+</div>
+
+
+<div class="details-grid">
+
+<div class="detail-card">
+
+<div class="detail-icon">🌮</div>
+
+<h3>Authentic Food</h3>
+
+<p>
+Traditional Mexican favorites made for
+breakfast and lunch.
+</p>
+
+</div>
+
+
+<div class="detail-card">
+
+<div class="detail-icon">👨‍👩‍👧‍👦</div>
+
+<h3>Family Friendly</h3>
+
+<p>
+A casual place to enjoy Mexican food
+with family and friends.
+</p>
+
+</div>
+
+
+<div class="detail-card">
+
+<div class="detail-icon">🚗</div>
+
+<h3>Drive-Through</h3>
+
+<p>
+Pick up your favorite food without
+having to leave your car.
+</p>
+
+</div>
+
+
+<div class="detail-card">
+
+<div class="detail-icon">🍳</div>
+
+<h3>Breakfast</h3>
+
+<p>
+Start your morning with traditional
+Mexican breakfast favorites.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     MENU
+========================= -->
+
+<section class="menu-section" id="menu">
+
+<div class="section-container">
+
+<div class="section-title">
+
+<div class="small">Our Food</div>
+
+<h2>Favorites From La Cabaña</h2>
+
+<p>
+Try some of our Mexican favorites.
+</p>
+
+</div>
+
+
+<div class="categories">
+
+<div class="category active">
+🌮 Favorites
+</div>
+
+<div class="category">
+🍳 Breakfast
+</div>
+
+<div class="category">
+🌯 Burritos
+</div>
+
+<div class="category">
+🫓 Gorditas
+</div>
+
+<div class="category">
+🥣 Menudo
+</div>
+
+</div>
+
+
+<div class="menu-grid">
+
+
+<!-- MENU 1 -->
+
+<div class="menu-card">
+
+<div class="menu-photo">
+
+<img
+src="https://images.unsplash.com/photo-1552332386-f8dd00dc2f85?auto=format&fit=crop&w=700&q=80"
+alt="Barbacoa tacos">
+
+</div>
+
+<div class="menu-info">
+
+<div class="menu-name">
+
+<span>Tacos de Barbacoa</span>
+
+<span class="menu-price">$7.99</span>
+
+</div>
+
+<p class="menu-description">
+Tender barbacoa with fresh toppings
+and traditional Mexican flavor.
+</p>
+
+</div>
+
+</div>
+
+
+<!-- MENU 2 -->
+
+<div class="menu-card">
+
+<div class="menu-photo">
+
+<img
+src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=700&q=80"
+alt="Barbacoa burrito">
+
+</div>
+
+<div class="menu-info">
+
+<div class="menu-name">
+
+<span>Burrito de Barbacoa</span>
+
+<span class="menu-price">$5.25</span>
+
+</div>
+
+<p class="menu-description">
+Warm flour tortilla filled with
+delicious barbacoa and toppings.
+</p>
+
+</div>
+
+</div>
+
+
+<!-- MENU 3 -->
+
+<div class="menu-card">
+
+<div class="menu-photo">
+
+<img
+src="https://images.unsplash.com/photo-1599974579688-8dbdd335c77f?auto=format&fit=crop&w=700&q=80"
+alt="Quesadilla">
+
+</div>
+
+<div class="menu-info">
+
+<div class="menu-name">
+
+<span>Quesadilla</span>
+
+<span class="menu-price">$6.99</span>
+
+</div>
+
+<p class="menu-description">
+Golden grilled tortilla packed with
+melted cheese and your favorite filling.
+</p>
+
+</div>
+
+</div>
+
+
+<!-- MENU 4 -->
+
+<div class="menu-card">
+
+<div class="menu-photo">
+
+<img
+src="https://images.unsplash.com/photo-1534352956036-cd81e27dd615?auto=format&fit=crop&w=700&q=80"
+alt="Mexican breakfast">
+
+</div>
+
+<div class="menu-info">
+
+<div class="menu-name">
+
+<span>Huevos con Barbacoa</span>
+
+<span class="menu-price">$7.99</span>
+
+</div>
+
+<p class="menu-description">
+A hearty Mexican breakfast with eggs
+and flavorful barbacoa.
+</p>
+
+</div>
+
+</div>
+
+
+<!-- MENU 5 -->
+
+<div class="menu-card">
+
+<div class="menu-photo">
+
+<img
+src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=80"
+alt="Menudo">
+
+</div>
+
+<div class="menu-info">
+
+<div class="menu-name">
+<span>Menudo</span>
+</div>
+
+<p class="menu-description">
+Traditional Mexican menudo served hot
+and full of flavor.
+</p>
+
+</div>
+
+</div>
+
+
+<!-- MENU 6 -->
+
+<div class="menu-card">
+
+<div class="menu-photo">
+
+<img
+src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=700&q=80"
+alt="Gorditas">
+
+</div>
+
+<div class="menu-info">
+
+<div class="menu-name">
+<span>Gorditas</span>
+</div>
+
+<p class="menu-description">
+Traditional gorditas prepared with
+delicious Mexican fillings.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     SPECIAL
+========================= -->
+
+<section class="special">
+
+<div class="section-container">
+
+<h2>Hungry?</h2>
+
+<p>
+Come taste authentic Mexican barbacoa today.
+</p>
+
+<a class="button button-gold"
+href="tel:+19153072032">
+📞 Call Us
+</a>
+
+<a class="button button-white"
+href="https://www.google.com/maps/search/?api=1&query=835+N+Zaragoza+Rd+El+Paso+TX+79907"
+target="_blank">
+📍 Find Us
+</a>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     GALLERY
+========================= -->
+
+<section class="gallery" id="gallery">
+
+<div class="section-container">
+
+<div class="section-title">
+
+<div class="small">La Cabaña</div>
+
+<h2>Food Gallery</h2>
+
+<p>
+A taste of what we're all about.
+</p>
+
+</div>
+
+
+<div class="gallery-grid">
+
+<div class="gallery-item">
+
+<img
+src="https://images.unsplash.com/photo-1552332386-f8dd00dc2f85?auto=format&fit=crop&w=700&q=80"
+alt="Tacos">
+
+</div>
+
+<div class="gallery-item">
+
+<img
+src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=700&q=80"
+alt="Burrito">
+
+</div>
+
+<div class="gallery-item">
+
+<img
+src="https://images.unsplash.com/photo-1599974579688-8dbdd335c77f?auto=format&fit=crop&w=700&q=80"
+alt="Quesadilla">
+
+</div>
+
+<div class="gallery-item">
+
+<img
+src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=700&q=80"
+alt="Mexican food">
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     REVIEWS
+========================= -->
+
+<section class="reviews" id="reviews">
+
+<div class="section-container">
+
+<div class="section-title">
+
+<div class="small">Customer Reviews</div>
+
+<h2>What Our Customers Say</h2>
+
+<p>
+See what people are saying about Barbacoa La Cabaña.
+</p>
+
+</div>
+
+
+<!-- RATING -->
+
+<div class="review-summary">
+
+<div class="big-rating">
+
+<div class="big-rating-number">
+5.0
+</div>
+
+<div class="big-rating-stars">
+★★★★★
+</div>
+
+<strong>Excellent</strong>
+
+<p>
+Customer rating
+</p>
+
+</div>
+
+
+<div class="rating-bars">
+
+<div class="rating-row">
+
+<span>5 ★</span>
+
+<div class="rating-bar">
+<div class="rating-fill"
+style="width:100%">
+</div>
+</div>
+
+<span>100%</span>
+
+</div>
+
+
+<div class="rating-row">
+
+<span>4 ★</span>
+
+<div class="rating-bar">
+<div class="rating-fill"
+style="width:0%">
+</div>
+</div>
+
+<span>0%</span>
+
+</div>
+
+
+<div class="rating-row">
+
+<span>3 ★</span>
+
+<div class="rating-bar">
+<div class="rating-fill"
+style="width:0%">
+</div>
+</div>
+
+<span>0%</span>
+
+</div>
+
+
+<div class="rating-row">
+
+<span>2 ★</span>
+
+<div class="rating-bar">
+<div class="rating-fill"
+style="width:0%">
+</div>
+</div>
+
+<span>0%</span>
+
+</div>
+
+
+<div class="rating-row">
+
+<span>1 ★</span>
+
+<div class="rating-bar">
+<div class="rating-fill"
+style="width:0%">
+</div>
+</div>
+
+<span>0%</span>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- REVIEW CARDS -->
+
+<div class="review-grid">
+
+
+<!-- REVIEW 1 -->
+
+<div class="review">
+
+<div class="review-photo">
+
+<img
+src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=80"
+alt="Customer photo">
+
+</div>
+
+<div class="review-content">
+
+<div class="reviewer">
+
+<img
+class="reviewer-avatar"
+src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80"
+alt="Customer">
+
+<div>
+
+<div class="reviewer-name">
+Happy Customer
+</div>
+
+<div class="verified">
+✓ Customer Review
+</div>
+
+</div>
+
+</div>
+
+<div class="stars">
+★★★★★
+</div>
+
+<p class="review-text">
+"Great Mexican food and delicious barbacoa.
+Everything tasted fresh and flavorful!"
+</p>
+
+<div class="review-footer">
+
+<span>Local Customer</span>
+<span>★★★★★</span>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- REVIEW 2 -->
+
+<div class="review">
+
+<div class="review-photo">
+
+<img
+src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=80"
+alt="Customer photo">
+
+</div>
+
+<div class="review-content">
+
+<div class="reviewer">
+
+<img
+class="reviewer-avatar"
+src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&q=80"
+alt="Customer">
+
+<div>
+
+<div class="reviewer-name">
+Local Customer
+</div>
+
+<div class="verified">
+✓ Customer Review
+</div>
+
+</div>
+
+</div>
+
+<div class="stars">
+★★★★★
+</div>
+
+<p class="review-text">
+"The barbacoa is full of flavor and the portions
+are great. Definitely coming back."
+</p>
+
+<div class="review-footer">
+
+<span>El Paso, TX</span>
+<span>★★★★★</span>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- REVIEW 3 -->
+
+<div class="review">
+
+<div class="review-photo">
+
+<img
+src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=80"
+alt="Customer photo">
+
+</div>
+
+<div class="review-content">
+
+<div class="reviewer">
+
+<img
+class="reviewer-avatar"
+src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80"
+alt="Customer">
+
+<div>
+
+<div class="reviewer-name">
+Local Customer
+</div>
+
+<div class="verified">
+✓ Customer Review
+</div>
+
+</div>
+
+</div>
+
+<div class="stars">
+★★★★★
+</div>
+
+<p class="review-text">
+"Friendly service and delicious traditional
+Mexican food. Highly recommended."
+</p>
+
+<div class="review-footer">
+
+<span>El Paso, TX</span>
+<span>★★★★★</span>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- REVIEW CTA -->
+
+<div class="review-cta">
+
+<h3>Love Your Visit?</h3>
+
+<p>
+Share your experience and help other El Paso
+customers discover La Cabaña.
+</p>
+
+<a
+class="button button-gold"
+href="https://www.google.com/search?q=Barbacoa+La+Caba%C3%B1a+835+N+Zaragoza+Rd+El+Paso+TX"
+target="_blank">
+⭐ Leave a Review
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     CONTACT
+========================= -->
+
+<section class="contact" id="contact">
+
+<div class="section-container">
+
+<div class="section-title">
+
+<div class="small">Come Visit</div>
+
+<h2>Find La Cabaña</h2>
+
+<p>
+Stop by and enjoy some delicious Mexican food.
+</p>
+
+</div>
+
+
+<div class="contact-grid">
+
+
+<div class="contact-card">
+
+<div class="contact-icon">📍</div>
+
+<h3>Our Location</h3>
+
+<p>
+<strong>835 N Zaragoza Rd</strong>
+</p>
+
+<p>
+El Paso, TX 79907
+</p>
+
+<br>
+
+<a
+class="button button-red"
+href="https://www.google.com/maps/search/?api=1&query=835+N+Zaragoza+Rd+El+Paso+TX+79907"
+target="_blank">
+Get Directions
+</a>
+
+</div>
+
+
+<div class="contact-card">
+
+<div class="contact-icon">📞</div>
+
+<h3>Call Us</h3>
+
+<p>
+Have a question? Give us a call.
+</p>
+
+<p>
+<strong>(915) 307-2032</strong>
+</p>
+
+<br>
+
+<a
+class="button button-red"
+href="tel:+19153072032">
+Call Now
+</a>
+
+</div>
+
+
+<div class="contact-card">
+
+<div class="contact-icon">🕐</div>
+
+<h3>Hours</h3>
+
+<p>
+Monday — Sunday
+</p>
+
+<p>
+<strong>8:00 AM — 4:00 PM</strong>
+</p>
+
+<p>
+Hours may change. Please call ahead.
+</p>
+
+</div>
+
+
+<div class="contact-card">
+
+<div class="contact-icon">🚗</div>
+
+<h3>Order & Pickup</h3>
+
+<p>
+Dine-in and drive-through available.
+</p>
+
+<br>
+
+<a
+class="button button-red"
+href="tel:+19153072032">
+Order / Call
+</a>
+
+</div>
+
+</div>
+
+
+<!-- MAP -->
+
+<iframe
+class="map"
+src="https://www.google.com/maps?q=835%20N%20Zaragoza%20Rd%2C%20El%20Paso%2C%20TX%2079907&output=embed"
+loading="lazy"
+allowfullscreen>
+</iframe>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+<div class="footer-grid">
+
+
+<div>
+
+<div class="footer-logo">
+
+<div class="footer-logo-symbol">
+🌮
+</div>
+
+<div>
+
+<strong style="font-size:22px;">
+Barbacoa La Cabaña
+</strong>
+
+<br>
+
+<small>
+AUTHENTIC MEXICAN FOOD
+</small>
+
+</div>
+
+</div>
+
+<p>
+Traditional Mexican flavor served
+in El Paso, Texas.
+</p>
+
+</div>
+
+
+<div>
+
+<h3>Quick Links</h3>
+
+<p>
+<a href="#about">About Us</a>
+</p>
+
+<p>
+<a href="#menu">Menu</a>
+</p>
+
+<p>
+<a href="#gallery">Gallery</a>
+</p>
+
+<p>
+<a href="#reviews">Reviews</a>
+</p>
+
+</div>
+
+
+<div>
+
+<h3>Contact</h3>
+
+<p>
+835 N Zaragoza Rd
+</p>
+
+<p>
+El Paso, TX 79907
+</p>
+
+<p>
+<a href="tel:+19153072032">
+(915) 307-2032
+</a>
+</p>
+
+</div>
+
+</div>
+
+
+<div class="copyright">
+
+© 2026 Barbacoa La Cabaña.
+All Rights Reserved.
+
+</div>
+
+</footer>
+
+</body>
+</html>
